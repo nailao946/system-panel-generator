@@ -1,0 +1,7 @@
+# Editor output / OS noise
+.DS_Store
+Thumbs.db
+*.log
+
+# Dependencies (the project itself has none - this folder is only for optional dev tools)
+node_modules/

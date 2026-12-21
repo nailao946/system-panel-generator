@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>系统面板生成器 · 网文/AI漫剧专用</title>
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header id="topbar">
+  <span class="logo">⚡ 系统面板生成器 <small>SYSTEM PANEL STUDIO</small></span>
+  <button class="tb-btn" id="undoBtn" title="Ctrl+Z">↶ 撤销</button>
+  <button class="tb-btn" id="redoBtn" title="Ctrl+Y">↷ 重做</button>
+  <span style="width:14px"></span>
+  <button class="tb-btn" id="zoomOut">－</button>
+  <span id="zoomLabel">100%</span>
+  <button class="tb-btn" id="zoomIn">＋</button>
+  <button class="tb-btn" id="fitBtn">适应窗口</button>
+  <button class="tb-btn" id="gatherBtn" title="把跑到画布外的模块拉回画布内">收拢画布</button>
+  <span class="sp"></span>
+  <button class="tb-btn" id="saveJson">存工程</button>
+  <button class="tb-btn" id="openJson">开工程</button>
+  <input type="file" id="jsonFile" accept=".json" style="display:none">
+  <button class="tb-btn" id="copyBtn">复制图片</button>
+  <button class="tb-btn primary" id="exportBtn">⬇ 导出 PNG</button>
+  <button class="tb-btn" id="resetBtn" title="清空画布">重置</button>
+</header>
+<main>
+  <aside id="left">
+    <details open>
+      <summary>＋ 添加模块</summary>
+      <div class="body"><div id="moduleGrid"></div></div>
+    </details>
+    <details open>
+      <summary>◈ 一键模板</summary>
+      <div class="body"><div id="tplGrid"></div></div>
+    </details>
+    <details open>
+      <summary>◐ 主题风格</summary>
+      <div class="body"><div id="themeGrid"></div></div>
+    </details>
+    <details open>
+      <summary>◧ 面板风格（边框/按钮整套）</summary>
+      <div class="body"><div id="skinGrid"></div>
+        <div class="hint" style="font-size:11px;line-height:1.7;margin-top:8px">风格决定边框形状、描边粗细、角标装饰与按钮样式；主题只负责配色。两者可自由组合。</div>
+      </div>
+    </details>
+    <details>
+      <summary>▣ 素材库（PNG 图标）</summary>
+      <div class="body">
+        <div class="row">
+          <button class="mini-btn" id="upBtn">＋ 上传图片</button>
+          <button class="mini-btn" id="clrBtn">清空素材</button>
+        </div>
+        <input type="file" id="assetFile" accept="image/*" multiple style="display:none">
+        <div id="assetGrid" class="asset-grid"></div>
+        <div class="hint" style="font-size:11px;line-height:1.7">支持 PNG/JPG/WebP，自动压缩至 256px 内。<br>上传后在物品、按钮、弹窗图标的「图标」里可选「图片·xxx」。</div>
+      </div>
+    </details>
+    <details open>
+      <summary>▭ 画布尺寸</summary>
+      <div class="body">
+        <div class="fld"><label class="fld-label">预设尺寸</label><select id="sizeSel"></select></div>
+        <div class="grid2">
+          <div class="fld"><label class="fld-label">宽 px</label><input type="number" id="wIn"></div>
+          <div class="fld"><label class="fld-label">高 px</label><input type="number" id="hIn"></div>
+        </div>
+      </div>
+    </details>
+    <details>
+      <summary>✦ 背景与特效</summary>
+      <div class="body">
+        <div class="fld"><label class="fld-label">背景底</label>
+          <select id="bgBaseSel">
+            <option value="grad">渐变底</option>
+            <option value="flat">纯色底</option>
+            <option value="none">无（全透明）</option>
+          </select>
+        </div>
+        <div class="fld" id="bgColorFld"><label class="fld-label">纯色底颜色</label><input type="color" id="bgColor" value="#0a1420"></div>
+        <div class="hint" id="transHint" hidden>背景底=无：画布与导出全透明，特效/外框自动关闭</div>
+        <div class="fld"><label class="fld-label">网格图案</label>
+          <select id="bgSel">
+            <option value="hex">六边形蜂窝</option>
+            <option value="grid">方格</option>
+            <option value="dots">点阵</option>
+            <option value="none">无</option>
+          </select>
+        </div>
+        <div class="fld"><label class="fld-label">网格强度</label><input type="range" id="gridAlpha" min="0" max="0.5" step="0.01"></div>
+        <div class="fld"><label class="fld-label">整体外框</label>
+          <select id="frameSel">
+            <option value="skin">跟随面板风格</option>
+            <option value="full">科技外框</option>
+            <option value="corner">仅四角</option>
+            <option value="none">无</option>
+          </select>
+        </div>
+        <div class="fld fld-check"><input type="checkbox" id="scanChk"><label class="fld-label" for="scanChk">扫描线</label></div>
+        <div class="fld"><label class="fld-label">扫描线强度</label><input type="range" id="scanAlpha" min="0" max="2" step="0.05"></div>
+        <div class="fld fld-check"><input type="checkbox" id="noiseChk"><label class="fld-label" for="noiseChk">噪点颗粒</label></div>
+        <div class="fld fld-check"><input type="checkbox" id="vigChk"><label class="fld-label" for="vigChk">暗角</label></div>
+        <div class="fld fld-check"><input type="checkbox" id="blobChk"><label class="fld-label" for="blobChk">辉光氛围</label></div>
+      </div>
+    </details>
+    <details>
+      <summary>文 文字与导出</summary>
+      <div class="body">
+        <div class="fld"><label class="fld-label">全局字体</label><select id="fontSel"></select></div>
+        <div class="fld"><label class="fld-label">导出倍率（越大越清晰）</label>
+          <select id="scaleSel">
+            <option value="1">1x（原尺寸）</option>
+            <option value="2">2x（推荐）</option>
+            <option value="3">3x（超清）</option>
+          </select>
+        </div>
+        <div class="fld"><label class="fld-label">文件名</label><input type="text" id="nameIn"></div>
+        <div class="fld fld-check"><input type="checkbox" id="transChk"><label class="fld-label" for="transChk">透明背景（用于视频叠加）</label></div>
+      </div>
+    </details>
+  </aside>
+
+  <div id="viewport">
+    <div id="canvasWrap">
+      <canvas id="cv"></canvas>
+      <canvas id="ov"></canvas>
+      <textarea id="inlineEdit" hidden spellcheck="false"></textarea>
+    </div>
+  </div>
+
+  <aside id="right">
+    <div class="sec-title">属性面板</div>
+    <div id="props"></div>
+    <div class="sec-title" style="margin-top:16px">图层（上=前）</div>
+    <div id="layers"></div>
+  </aside>
+</main>
+<div id="toast"></div>
+<script src="js/themes.js"></script>
+<script src="js/modules.js"></script>
+<script src="js/templates.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
