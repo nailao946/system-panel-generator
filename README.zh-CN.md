@@ -1,4 +1,6 @@
-# System Panel Generator（系统面板生成器 · System Panel Studio）
+<div align="center">
+
+# 🖥️ System Panel Generator（系统面板生成器 · System Panel Studio）
 
 [English](README.md) | **简体中文**
 
@@ -6,9 +8,16 @@
 系统弹窗、任务卡、奖励/商城、属性面板、抽奖转盘、结算界面。
 双击 `index.html` 即用，无需安装、无需服务器、无需构建，完全离线。
 
-[![License](https://img.shields.io/badge/License-ANCL--1.0%20(Non--Commercial)%20%2B%20Attribution-red.svg)](LICENSE.zh-CN.md)
-![Frontend](https://img.shields.io/badge/Frontend-Vanilla%20JS%20%2B%20Canvas%20(no%20deps)-orange)
-![Runs offline](https://img.shields.io/badge/Offline-ready-green)
+[![License](https://img.shields.io/badge/License-ANCL--1.0%20(非商用%20%2B%20署名)-red?style=flat-square)](LICENSE.zh-CN.md)
+![Frontend](https://img.shields.io/badge/Frontend-Vanilla%20JS%20%2B%20Canvas%202D-orange?style=flat-square&logo=javascript&logoColor=black)
+![Runs offline](https://img.shields.io/badge/Offline-ready-green?style=flat-square)
+![Modules](https://img.shields.io/badge/Modules-21-blueviolet?style=flat-square)
+![Templates](https://img.shields.io/badge/Templates-16-blue?style=flat-square)
+![Themes](https://img.shields.io/badge/Themes-10%20%C3%97%20Skins%2010-9cf?style=flat-square)
+
+**▶️ [打开 index.html](index.html)** &nbsp;·&nbsp; 📄 [许可协议](LICENSE.zh-CN.md) &nbsp;·&nbsp; 🖼️ [截图](screenshots/)
+
+</div>
 
 ![系统面板生成器编辑器](screenshots/editor.png)
 
@@ -16,40 +25,20 @@
 
 ---
 
-## 目录
-
-- [为什么做这个工具](#为什么做这个工具)
-- [风格参考](#风格参考)
-- [功能特性](#功能特性)
-- [模块库（21 种）](#模块库21-种)
-- [模板（16）· 主题（10）· 面板风格（10）](#模板16主题10面板风格10)
-- [快速开始](#快速开始)
-- [编辑指南](#编辑指南)
-- [键盘快捷键](#键盘快捷键)
-- [导出用于 AI 视频 / 短剧流程](#导出用于-ai-视频--短剧流程)
-- [URL 参数（自动化与预览）](#url-参数自动化与预览)
-- [目录结构](#目录结构)
-- [测试](#测试)
-- [兼容性说明](#兼容性说明)
-- [开源许可](#开源许可)
-- [致谢](#致谢)
-
----
-
-## 为什么做这个工具
+## ✨ 为什么做这个工具
 
 AI 绘图 / 视频模型擅长人物和场景，但遇到**文字密集的 HUD 面板**（几十个清晰的中文标签、进度条、物品格、价格，还要按剧情反复改字）
 就很容易翻车：文字乱码、想改一个字就得整张重新生成。
 
 本工具改用 **Canvas 2D** 来渲染这类面板：
 
-- 文字就是真文字——任意导出倍率（1× / 2× / 3×）都清晰，点一下就能改，不会出现 AI 错字
-- 所有内容都是可拖拽模块——一套版式可以复用到整部剧，只改文字
-- 支持导出**透明背景 PNG**，直接丢进剪映 / PR 叠在 AI 生成的视频上做特效字卡
+- 🔤 **文字就是真文字**——任意导出倍率（1× / 2× / 3×）都清晰，点一下就能改，不会出现 AI 错字
+- 🧱 **所有内容都是可拖拽模块**——一套版式可以复用到整部剧，只改文字
+- 🎞️ **导出透明背景 PNG**——直接丢进剪映 / PR 叠在 AI 生成的视频上做特效字卡
 
 ---
 
-## 风格参考
+## 🎨 风格参考
 
 内置主题与模板的灵感来自这类霓虹科幻 HUD 风格（参考图）：
 
@@ -63,7 +52,7 @@ AI 绘图 / 视频模型擅长人物和场景，但遇到**文字密集的 HUD �
 
 ---
 
-## 功能特性
+## 🧩 功能特性
 
 - 🧩 **21 种现成模块**：系统标题、提示文本、任务卡、奖励/商城列表、属性面板、进度条、终端日志、倒计时、数据网格、徽章/标签、人物信息、星级评价、装饰分割线、大数字/伤害、选择按钮组、系统弹窗、商城网格、货币余额栏、抽奖大转盘、十连抽结果、空白面板
 - ⚡ **16 套一键模板**：按 1080×1920 竖屏设计，可自适应任意画布尺寸
@@ -79,7 +68,7 @@ AI 绘图 / 视频模型擅长人物和场景，但遇到**文字密集的 HUD �
 
 ---
 
-## 模块库（21 种）
+## 🧱 模块库（21 种）
 
 | 类型 key | 模块 | 作用 |
 |---|---|---|
@@ -107,7 +96,7 @@ AI 绘图 / 视频模型擅长人物和场景，但遇到**文字密集的 HUD �
 
 ---
 
-## 模板（16）· 主题（10）· 面板风格（10）
+## 🎭 模板（16）· 主题（10）· 面板风格（10）
 
 **模板**：经典系统提示 · 任务发布 · 宿主属性面板 · 升级结算 · 高危警告弹窗 · 生存系统总览 · 签到奖励 · 战斗通报 · 系统商城 · 抽奖大转盘 · 十连抽结果 · 任务弹窗（接取/拒绝）· 横排是/否抉择 · 金属风数据面板 · 系统主界面 · 空白画布。
 
@@ -117,7 +106,7 @@ AI 绘图 / 视频模型擅长人物和场景，但遇到**文字密集的 HUD �
 
 ---
 
-## 快速开始
+## 🚀 快速开始
 
 1. 下载 / 克隆本仓库
 2. 双击 **`index.html`**，用 Chrome / Edge / Firefox 打开即可
@@ -135,7 +124,7 @@ node test-render.js
 
 ---
 
-## 编辑指南
+## ✏️ 编辑指南
 
 1. 左侧选一套**一键模板**（或从「空白画布」开始），再调整**主题**（配色）与**面板风格**（边框/按钮）
 2. 在「＋ 添加模块」里加模块；点击画布上的模块，在右侧**属性面板**里改内容
@@ -148,7 +137,7 @@ node test-render.js
 
 ---
 
-## 键盘快捷键
+## ⌨️ 键盘快捷键
 
 | 快捷键 | 作用 |
 |---|---|
@@ -164,7 +153,7 @@ node test-render.js
 
 ---
 
-## 导出用于 AI 视频 / 短剧流程
+## 🎬 导出用于 AI 视频 / 短剧流程
 
 - 「背景底」选**无**，或勾选**透明背景**，导出带 alpha 通道的 PNG
 - 用 **2× 或 3×** 导出，视频里放大推拉后依然清晰
@@ -173,7 +162,7 @@ node test-render.js
 
 ---
 
-## URL 参数（自动化与预览）
+## 🔗 URL 参数（自动化与预览）
 
 在 `index.html?…` 后追加：
 
@@ -191,7 +180,7 @@ node test-render.js
 
 ---
 
-## 目录结构
+## 📁 目录结构
 
 ```
 system-panel-generator/
@@ -212,7 +201,7 @@ system-panel-generator/
 
 ---
 
-## 测试
+## 🧪 测试
 
 `test-render.js` 在 Node `vm` 沙箱里加载真实 JS 文件、用 stub canvas 上下文渲染「全部模板 × 主题 × 面板风格」以及所有模块类型，并捕获渲染器内部 try/catch 吞掉的绘制异常：
 
@@ -224,7 +213,7 @@ BG_RULE 规则断言 6/6 通过
 
 ---
 
-## 兼容性说明
+## 🔍 兼容性说明
 
 - 在 Chromium 系浏览器（Chrome / Edge）测试通过，Firefox 同样可用
 - 字体列表以 Windows 自带字体为主（微软雅黑、黑体、等线、宋体、楷体、幼圆、仿宋、Consolas）；macOS / Linux 会回退到默认中文字体，字形宽度可能略有差异
@@ -233,7 +222,17 @@ BG_RULE 规则断言 6/6 通过
 
 ---
 
-## 开源许可
+## 🛠️ 技术栈
+
+![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Canvas 2D](https://img.shields.io/badge/Canvas-2D%20API-E34F26?style=flat-square&logo=html5&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-test%20only-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+
+---
+
+## 📄 开源许可
 
 本项目采用 **署名-非商业性使用许可 1.0（ANCL-1.0）**，详见 [LICENSE.zh-CN.md](LICENSE.zh-CN.md)（中文）与 [LICENSE](LICENSE)（英文，冲突时以英文为准）：
 
@@ -246,8 +245,12 @@ BG_RULE 规则断言 6/6 通过
 
 ---
 
-## 致谢
+## 🙏 致谢
 
 - 设计、代码与内置模板：nailao946
 - 基于浏览器原生 Canvas 2D API 构建，无任何第三方库
 - `screenshots/` 中的图片为本项目制作的参考图
+
+---
+
+⭐️ From [nailao946](https://github.com/nailao946)

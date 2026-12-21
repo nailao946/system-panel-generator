@@ -1,18 +1,24 @@
-# System Panel Generator (System Panel Studio)
+<div align="center">
+
+# 🖥️ System Panel Generator
 
 **English** | [简体中文](README.zh-CN.md)
 
 A **zero-dependency, single-page browser tool** for designing cyberpunk "System" HUD panels (系统面板) —
-the status windows, quest pop-ups, shops, gacha wheels, attribute screens and reward summaries seen in
+status windows, quest pop-ups, shops, gacha wheels, attribute screens and reward summaries seen in
 **web novels, AI short dramas, comic-drama videos and novel-promo clips**.
 Open `index.html` by double-click and start designing — no installation, no server, no build step, works fully offline.
 
-[![License](https://img.shields.io/badge/License-ANCL--1.0%20(Non--Commercial)%20%2B%20Attribution-red.svg)](LICENSE)
-![Frontend](https://img.shields.io/badge/Frontend-Vanilla%20JS%20%2B%20Canvas%20(no%20deps)-orange)
-![Runs offline](https://img.shields.io/badge/Offline-ready-green)
-![Modules](https://img.shields.io/badge/Modules-21-blueviolet)
-![Templates](https://img.shields.io/badge/Templates-16-blue)
-![Themes](https://img.shields.io/badge/Themes-10%20%C3%97%20Skins%2010-9cf)
+[![License](https://img.shields.io/badge/License-ANCL--1.0%20(Non--Commercial)%20%2B%20Attribution-red?style=flat-square)](LICENSE)
+![Frontend](https://img.shields.io/badge/Frontend-Vanilla%20JS%20%2B%20Canvas%202D-orange?style=flat-square&logo=javascript&logoColor=black)
+![Runs offline](https://img.shields.io/badge/Offline-ready-green?style=flat-square)
+![Modules](https://img.shields.io/badge/Modules-21-blueviolet?style=flat-square)
+![Templates](https://img.shields.io/badge/Templates-16-blue?style=flat-square)
+![Themes](https://img.shields.io/badge/Themes-10%20%C3%97%20Skins%2010-9cf?style=flat-square)
+
+**▶️ [Open index.html](index.html)** &nbsp;·&nbsp; 📄 [License](LICENSE) &nbsp;·&nbsp; 🖼️ [Screenshots](screenshots/)
+
+</div>
 
 ![System Panel Studio editor](screenshots/editor.png)
 
@@ -20,41 +26,19 @@ Open `index.html` by double-click and start designing — no installation, no se
 
 ---
 
-## Table of Contents
+## ✨ Why this tool
 
-- [Why this tool](#why-this-tool)
-- [Style references](#style-references)
-- [Features](#features)
-- [Module library (21)](#module-library-21)
-- [Templates (16) · Themes (10) · Skins (10)](#templates-16--themes-10--skins-10)
-- [Quick start](#quick-start)
-- [Editing guide](#editing-guide)
-- [Keyboard shortcuts](#keyboard-shortcuts)
-- [Exporting for AI video / short-drama workflows](#exporting-for-ai-video--short-drama-workflows)
-- [URL parameters (automation & previews)](#url-parameters-automation--previews)
-- [Project structure](#project-structure)
-- [Testing](#testing)
-- [Compatibility notes](#compatibility-notes)
-- [License](#license)
-- [Credits](#credits)
-
----
-
-## Why this tool
-
-AI image and video generators are great at characters and scenes, but **text-heavy HUD panels** (dozens of crisp labels,
-progress bars, item grids and prices that must be edited again and again for every scene) are exactly where they struggle —
-text gets garbled and every change means regenerating the whole picture.
+AI image and video generators are great at characters and scenes, but **text-heavy HUD panels** (dozens of crisp labels, progress bars, item grids and prices that must be edited again and again for every scene) are exactly where they struggle — text gets garbled and every change means regenerating the whole picture.
 
 This tool renders those panels with the **Canvas 2D API** instead:
 
-- Text is real text — crisp at any export scale (1× / 2× / 3×), editable in one click, no AI typos.
-- Everything is a draggable module — re-use one style across a whole series, change only the words.
-- Export **transparent PNGs** and drop them straight onto AI-generated video in CapCut / Jianying / Premiere as an overlay.
+- 🔤 **Text is real text** — crisp at any export scale (1× / 2× / 3×), editable in one click, no AI typos.
+- 🧱 **Everything is a draggable module** — re-use one style across a whole series, change only the words.
+- 🎞️ **Transparent PNG export** — drop it straight onto AI-generated video in CapCut / Jianying / Premiere as an overlay.
 
 ---
 
-## Style references
+## 🎨 Style references
 
 The built-in themes and templates are inspired by this kind of neon sci-fi HUD look (concept references):
 
@@ -68,7 +52,7 @@ The built-in themes and templates are inspired by this kind of neon sci-fi HUD l
 
 ---
 
-## Features
+## 🧩 Features
 
 - 🧩 **21 ready-made modules** — titles, text, quest cards, reward/shop lists, stat bars, progress bars, terminals, countdown timers, data grids, badges, character profiles, star ratings, dividers, big numbers, choice buttons, system dialogs, shop grids, wallet bars, gacha wheels, 10-pull result screens, blank panels.
 - ⚡ **16 one-click templates** — 1080×1920 vertical-first layouts, auto-scaled to any canvas size.
@@ -84,7 +68,7 @@ The built-in themes and templates are inspired by this kind of neon sci-fi HUD l
 
 ---
 
-## Module library (21)
+## 🧱 Module library (21)
 
 | Key | Module | What it renders |
 |---|---|---|
@@ -112,7 +96,7 @@ The built-in themes and templates are inspired by this kind of neon sci-fi HUD l
 
 ---
 
-## Templates (16) · Themes (10) · Skins (10)
+## 🎭 Templates (16) · Themes (10) · Skins (10)
 
 **Templates:** Classic system prompt · Mission issued · Host status panel · Level-up settlement · High-risk warning pop-up · Survival system overview · Daily check-in · Battle report · System shop · Lucky draw wheel · 10-pull results · Quest pop-up (accept / decline) · Horizontal yes / no choice · Metal data panel · System main screen · Blank canvas.
 
@@ -122,7 +106,7 @@ The built-in themes and templates are inspired by this kind of neon sci-fi HUD l
 
 ---
 
-## Quick start
+## 🚀 Quick start
 
 1. Download / clone this repository.
 2. Double-click **`index.html`** — it opens in Chrome, Edge or Firefox. That's it.
@@ -140,7 +124,7 @@ node test-render.js
 
 ---
 
-## Editing guide
+## ✏️ Editing guide
 
 1. **Pick a template** on the left (or start from *Blank canvas*), then adjust **theme** (colours) and **skin** (borders/buttons).
 2. **Add modules** from *＋ 添加模块*; click a module on the canvas to edit its fields in the right-hand **properties panel**.
@@ -153,7 +137,7 @@ node test-render.js
 
 ---
 
-## Keyboard shortcuts
+## ⌨️ Keyboard shortcuts
 
 | Shortcut | Action |
 |---|---|
@@ -169,7 +153,7 @@ node test-render.js
 
 ---
 
-## Exporting for AI video / short-drama workflows
+## 🎬 Exporting for AI video / short-drama workflows
 
 - Choose **background → none (无)** or tick **transparent background** to export a PNG with an alpha channel.
 - Export at **2× or 3×** so the panel stays sharp after zooming / panning in the video editor.
@@ -178,7 +162,7 @@ node test-render.js
 
 ---
 
-## URL parameters (automation & previews)
+## 🔗 URL parameters (automation & previews)
 
 Append parameters to `index.html?…`:
 
@@ -196,7 +180,7 @@ Example: `index.html?tpl=0&theme=ice&skin=glass&png=1`.
 
 ---
 
-## Project structure
+## 📁 Project structure
 
 ```
 system-panel-generator/
@@ -217,7 +201,7 @@ system-panel-generator/
 
 ---
 
-## Testing
+## 🧪 Testing
 
 `test-render.js` loads the real JS files in a Node `vm` sandbox with a stub canvas context and renders every template × theme × skin combination plus every module type, catching exceptions swallowed inside the renderer:
 
@@ -229,7 +213,7 @@ BG_RULE 规则断言 6/6 通过
 
 ---
 
-## Compatibility notes
+## 🔍 Compatibility notes
 
 - Tested in Chromium-based browsers (Chrome / Edge); Firefox works as well.
 - The font list focuses on fonts shipped with Windows (Microsoft YaHei, SimHei, DengXian, SimSun, KaiTi, YouYuan, FangSong, Consolas). On macOS / Linux the browser falls back to a default CJK font — you can still change any text's colour/size, just expect slightly different glyph metrics.
@@ -238,7 +222,17 @@ BG_RULE 规则断言 6/6 通过
 
 ---
 
-## License
+## 🛠️ Tech Stack
+
+![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Canvas 2D](https://img.shields.io/badge/Canvas-2D%20API-E34F26?style=flat-square&logo=html5&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-test%20only-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+
+---
+
+## 📄 License
 
 This project is **source-available for non-commercial use** under the
 **Attribution-NonCommercial License 1.0 (ANCL-1.0)** — see [LICENSE](LICENSE) (English) and [LICENSE.zh-CN.md](LICENSE.zh-CN.md) (中文).
@@ -253,8 +247,12 @@ Panels you export from your own text and materials are yours to use.
 
 ---
 
-## Credits
+## 🙏 Credits
 
 - Design, code and built-in templates: nailao946.
 - Built with the browser's native Canvas 2D API — no third-party libraries.
 - Screenshots in `screenshots/` are reference images created for this project.
+
+---
+
+⭐️ From [nailao946](https://github.com/nailao946)
